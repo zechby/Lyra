@@ -1,2 +1,2 @@
-def test_lyra_imports() -> None:
-    import lyra  # noqa: F401
+def test_lyren_imports() -> None:
+    import lyren  # noqa: F401
