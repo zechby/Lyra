@@ -11,7 +11,7 @@ license = "AGPL-3.0-or-later"
 authors = [{ name = "Brian Yang" }]
 
 [dependency-groups]
-dev = ["ruff", "mypy", "pytest"]
+dev = ["ruff>=0.17", "mypy", "pytest"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
