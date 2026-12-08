@@ -3,7 +3,7 @@ requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
-name = "lyra"
+name = "lyren"
 version = "0.0.1"
 description = "An engine for a local proactive AI companion."
 requires-python = ">=3.14"
