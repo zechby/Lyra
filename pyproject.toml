@@ -5,7 +5,19 @@ build-backend = "hatchling.build"
 [project]
 name = "lyra"
 version = "0.0.1"
-description = "A local engine for a proactive AI companion with plug-in persona packs."
+description = "An engine for a local proactive AI companion."
 requires-python = ">=3.14"
 license = "AGPL-3.0-or-later"
 authors = [{ name = "Brian Yang" }]
+
+[dependency-groups]
+dev = ["ruff", "mypy", "pytest"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
